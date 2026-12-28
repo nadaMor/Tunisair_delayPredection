@@ -1,0 +1,8 @@
+Taille du dataset : 107 833 vols 
+10 col : 9 var textuelles et une cible num
+0 val manquante et aucune ligne dupliquée
+var cible (retard en min): target -> médiane 14 min : 75% des vals sont inf ou égales à 43 min, et le max atteint 3451 min
+dates sont correctement converties !
+    DATOP : date du vol, par exemple 2016-01-03.
+    STD : départ prévu, par exemple 2016-01-03 10:30:00.
+    STA : arrivée prévue, par exemple 2016-01-03 12.55.00.
